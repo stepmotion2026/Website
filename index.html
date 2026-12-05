@@ -38,7 +38,6 @@
         <text x="750" y="414" fill="url(#side)">MOTION</text>
         <text x="750" y="408" fill="url(#side)">MOTION</text>
         <text x="750" y="400" fill="url(#metal)">MOTION</text>
-        <text x="750" y="400" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.5">MOTION</text>
       </g>
       <!-- schwebende Timeline -->
       <ellipse cx="750" cy="560" rx="420" ry="26" fill="#000" opacity=".9" filter="url(#soft)"/>
@@ -118,6 +117,7 @@
       <ellipse cx="390" cy="200" rx="64" ry="34" transform="rotate(-30 390 200)" fill="#fff" opacity=".18"/>
       <circle cx="510" cy="320" r="16" fill="url(#flare)"/>
       <circle cx="372" cy="186" r="8" fill="#fff" opacity=".8"/>
+
     </svg>
   </div>
 </section>
@@ -202,11 +202,11 @@ const render=k=>{tiles.innerHTML=T[k].map(t=>t[0]==='art'?`<div class="tile" ari
 $('#fmt').onchange=e=>render(e.target.value);render('vlog');
 
 /* Projekt-Galerie – Thumbnails aus dem stepmotion-Archiv (laden auf eigener Domain) */
-const P=[['img/storch-tile.jpg','storchenverlag','Storchenverlag','Selbstdarstellung eines Buchverlags.'],['img/atha-tile.jpg','maximus','Maximus Fight Night IV','Social-Media-Content rund um Atha Kasapis.'],['img/weiss-tile.jpg','weiss','Peter Weiss','Porträt für WBC Muay Thai Deutschland.'],['img/alomos-tile.jpg','alamos','Damien Alamos','Interview mit dem Lumpini Champion.'],['img/lucas-tile.jpg','lucas','Matt Lucas','Vlog von der WM in Verona.']];
+const P=[['img/storch-tile.jpg','vid/storchenverlag-tanne-1.mp4#t=40','storchenverlag','Storchenverlag','Selbstdarstellung eines Buchverlags.'],['img/atha-tile.jpg','vid/atha-part-2.mp4#t=5','maximus','Maximus Fight Night IV','Social-Media-Content rund um Atha Kasapis.'],['img/weiss-tile.jpg','vid/peter-weiss-intro.mp4#t=10','weiss','Peter Weiss','Porträt für WBC Muay Thai Deutschland.'],['img/alomos-tile.jpg','vid/damien-alomos-interview.mp4#t=20','alamos','Damien Alamos','Interview mit dem Lumpini Champion.'],['img/lucas-tile.jpg','vid/matt-lucas-vlog.mp4#t=20','lucas','Matt Lucas','Vlog von der WM in Verona.']];
 
 
 const prail=$('#prail');
-prail.innerHTML=P.map((p,i)=>`<figure class="pi ${i%2===0?'w':'n'}"><a href="projekte.html#${p[1]}" style="text-decoration:none;color:inherit"><div class="m" style="background-image:url(${p[0]})"></div><figcaption><b>${p[2]}.</b> ${p[3]}</figcaption></a></figure>`).join('');
+prail.innerHTML=P.map((p,i)=>`<figure class="pi ${i%2===0?'w':'n'}"><a href="projekte.html#${p[2]}" style="text-decoration:none;color:inherit"><div class="m" data-preview="${p[1]}" style="background-image:url(${p[0]})"></div><figcaption><b>${p[3]}.</b> ${p[4]}</figcaption></a></figure>`).join('');
 const pi=[...prail.children];
 const pcur=()=>{let b=0,d=1e9;pi.forEach((s,i)=>{const x=Math.abs(s.offsetLeft-pi[0].offsetLeft-prail.scrollLeft);if(x<d){d=x;b=i}});return b};
 const pgo=i=>{i=Math.max(0,Math.min(pi.length-1,i));prail.scrollTo({left:pi[i].offsetLeft-pi[0].offsetLeft,behavior:'smooth'})};
