@@ -1,0 +1,19 @@
+stepmotion.de – Website-Paket
+==============================
+
+Hochladen
+- Den kompletten Inhalt dieses Ordners (nicht den Ordner selbst) in das
+  Hauptverzeichnis deines Webspace hochladen, z. B. per FTP/SFTP oder über
+  den Dateimanager deines Hosters. index.html muss direkt im Wurzelverzeichnis liegen.
+- Die Ordner fonts, img und vid mit hochladen – ohne sie fehlen Schrift, Bilder und Videos.
+- SSL/HTTPS beim Hoster für stepmotion.de aktivieren (meist ein Schalter, Let's Encrypt).
+
+Vor dem Livegang ausfüllen (gelb markiert auf den Seiten)
+- impressum.html: Inhaber, ggf. USt-IdNr.
+- datenschutz.html: Name, Hosting-Anbieter, Datum.
+
+Hinweise
+- Keine Datenbank, kein PHP nötig: reine statische Website.
+- Das Anfrageformular öffnet das E-Mail-Programm des Besuchers mit fertiger
+  Nachricht an step_motion@outlook.de (keine Server-Speicherung).
+- Schriften (Inter, Yellowtail – SIL Open Font License) liegen lokal im Ordner fonts.

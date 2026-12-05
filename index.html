@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>stepmotion production</title>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<header class="gnav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="stepmotion Startseite">stepmotion</a>
+  <nav class="links" aria-label="Hauptnavigation"><a href="leistungen.html">Leistungen</a><a href="projekte.html">Projekte</a><a href="ueber-uns.html">Über uns</a><a href="kontakt.html">Kontakt</a></nav>
+</div></header>
+<nav class="lnav" id="lnav" aria-label="Schnellnavigation">
+  <b>stepmotion</b><a class="s" href="#leistungen">Leistungen</a><a class="s" href="#projekte">Projekte</a><a class="btn" href="#kontakt">Anfragen</a>
+</nav>
+
+<section class="hero" id="top">
+  <div class="stage" aria-hidden="true">
+    <svg viewBox="0 0 1500 640" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#ffffff"/><stop offset=".18" stop-color="#d9dde2"/><stop offset=".46" stop-color="#3a3d42"/><stop offset=".62" stop-color="#9aa3ab"/><stop offset=".85" stop-color="#e9edf0"/><stop offset="1" stop-color="#6b7178"/>
+        </linearGradient>
+        <linearGradient id="side" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2d31"/><stop offset="1" stop-color="#050505"/></linearGradient>
+        <filter id="rim" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="14"/></filter>
+        <filter id="soft"><feGaussianBlur stdDeviation="30"/></filter>
+        <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2a2e"/><stop offset="1" stop-color="#121214"/></linearGradient>
+        <linearGradient id="clipA" x1="0" x2="1"><stop offset="0" stop-color="#81b0ba"/><stop offset="1" stop-color="#4d8996"/></linearGradient>
+        <linearGradient id="clipB" x1="0" x2="1"><stop offset="0" stop-color="#9c7fd1"/><stop offset="1" stop-color="#6b55a3"/></linearGradient>
+        <linearGradient id="clipC" x1="0" x2="1"><stop offset="0" stop-color="#d98aa8"/><stop offset="1" stop-color="#a65a7a"/></linearGradient>
+        <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/></linearGradient>
+      </defs>
+      <!-- Wortskulptur -->
+      <g font-family="Inter, sans-serif" font-weight="900" font-size="330" letter-spacing="-22" text-anchor="middle">
+        <text x="750" y="400" fill="#7fd6e6" opacity=".35" filter="url(#rim)">MOTION</text>
+        <text x="750" y="414" fill="url(#side)">MOTION</text>
+        <text x="750" y="408" fill="url(#side)">MOTION</text>
+        <text x="750" y="400" fill="url(#metal)">MOTION</text>
+        <text x="750" y="400" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.5">MOTION</text>
+      </g>
+      <!-- schwebende Timeline -->
+      <ellipse cx="750" cy="560" rx="420" ry="26" fill="#000" opacity=".9" filter="url(#soft)"/>
+      <g class="plane">
+        <rect x="330" y="230" width="840" height="300" rx="22" fill="url(#glass)" stroke="#3a3a3e"/>
+        <rect x="330" y="230" width="840" height="300" rx="22" fill="url(#shine)"/>
+        <g fill="#ff5f57"><circle cx="356" cy="254" r="6"/></g><circle cx="376" cy="254" r="6" fill="#febc2e"/><circle cx="396" cy="254" r="6" fill="#28c840"/>
+        <text x="1150" y="259" fill="#86868b" font-family="Inter" font-size="14" text-anchor="end">00:00:25:20</text>
+        <g fill="#2c2c30"><rect x="350" y="280" width="800" height="1"/></g>
+        <g font-family="Inter" font-size="11" fill="#86868b"><text x="352" y="302">V3</text><text x="352" y="352">V2</text><text x="352" y="402">V1</text><text x="352" y="452">A1</text><text x="352" y="492">A2</text></g>
+        <rect x="380" y="290" width="150" height="34" rx="6" fill="url(#clipC)"/><rect x="560" y="290" width="240" height="34" rx="6" fill="url(#clipB)"/>
+        <rect x="380" y="340" width="300" height="34" rx="6" fill="url(#clipB)"/><rect x="690" y="340" width="190" height="34" rx="6" fill="url(#clipA)"/><rect x="890" y="340" width="230" height="34" rx="6" fill="url(#clipC)"/>
+        <rect x="380" y="390" width="220" height="34" rx="6" fill="url(#clipA)"/><rect x="610" y="390" width="330" height="34" rx="6" fill="url(#clipA)"/><rect x="950" y="390" width="190" height="34" rx="6" fill="url(#clipB)"/>
+        <g fill="#81b0ba" opacity=".55">
+          <path d="M380 452 l8-10 8 14 8-18 8 22 8-16 8 12 8-20 8 18 8-10 8 14 8-8 8 12 8-18 8 22 8-14 8 6 8-12 8 16 8-8 8 4 8-14 8 20 8-12 8 6 8-10 8 18 8-14 8 10 8-6 8 14 8-20 8 16 8-8 8 12 8-16 8 10 8-4 8 14 8-18 8 22 8-12 8 6 8-10 8 14 8-8 8 4 8-12 8 18 8-14 8 10 8-6 8 16 8-20 8 14 8-8 8 12 8-16 8 10 8-4 8 14 8-18 8 22 8-12 8 6 8-10 8 14 8-8 8 4 8-12 8 18 8-14 8 10 8-6 8 16 8-20 8 14 8-8 8 12 8-16 8 10 8-4 8 14 8-18 8 22 8-12 8 6 8-10" fill="none" stroke="#81b0ba" stroke-width="2"/>
+        </g>
+        <rect x="380" y="480" width="740" height="22" rx="6" fill="#2a3a3d"/>
+        <g class="playhead"><rect x="600" y="276" width="2" height="236" fill="#fff"/><path d="M593 272h16l-8 10z" fill="#fff"/></g>
+      </g>
+    </svg>
+  </div>
+  <div class="wrap hero-low">
+    <div>
+      <p class="pname">stepmotion production</p>
+      <h1 class="promise">Building trust.</h1>
+    </div>
+    <div class="platter">
+      <p>Angebot nach Projekt<span>Plochingen · Region Stuttgart</span></p>
+      <a class="btn" href="#kontakt">Projekt anfragen</a>
+    </div>
+  </div>
+</section>
+
+<section class="intro"><div class="wrap copy">
+  <p class="h2">Videos, die Vertrauen aufbauen.</p>
+  <p class="lead">Wir verbinden <b>hochwertige Videoproduktion</b>, frische Gestaltung und nachhaltige Lösungen – für jedes Projekt und jeden Content. Vom ersten Vlog bis zum Livestream: <b>ein Team, von Idee bis Upload.</b></p>
+</div></section>
+
+<section class="hl" id="leistungen">
+  <div class="wrap hl-head"><h2 class="h2">Unsere Leistungen.</h2><a class="tl" href="leistungen.html">Alle Leistungen</a></div>
+  <div class="rail" id="rail" tabindex="0" aria-label="Leistungen">
+    <article class="slide"><div class="art" style="background-image:url(img/vlog.jpg),radial-gradient(60% 80% at 70% 60%,#2f6672,#0b1416 70%)"></div><p class="t"><span>VLog-Produktion</span>Es beginnt mit dir. Wir machen daraus eine Geschichte.</p></article>
+    <article class="slide"><div class="art" style="background-image:url(img/live.jpg),radial-gradient(60% 80% at 30% 60%,#4b3a78,#0d0b14 70%)"></div><p class="t"><span>Livestream</span>Live auf YouTube. Sauber produziert, in Echtzeit.</p></article>
+    <article class="slide"><div class="art" style="background-image:url(img/interview.jpg),radial-gradient(60% 80% at 60% 40%,#7a3b55,#140a0f 70%)"></div><p class="t"><span>Interview-Produktion</span>Du und dein Team – ehrlich vor der Kamera.</p></article>
+    <article class="slide"><div class="art" style="background-image:url(img/drohne.jpg),radial-gradient(60% 80% at 50% 70%,#2a4f57,#06090a 70%)"></div><p class="t"><span>Drohne &amp; Film</span>Neue Perspektiven. Von oben bis zum letzten Schnitt.</p></article>
+  </div>
+  <div class="ctrl"><button class="pad" id="prev" aria-label="Vorherige Leistung">‹</button><div class="dots" id="dots"></div><button class="pad" id="next" aria-label="Nächste Leistung">›</button></div>
+</section>
+
+<section class="chap" id="ueber">
+  <div class="wrap copy">
+    <p class="eyebrow">Über uns</p>
+    <h2 class="display grad">Mit Leidenschaft. Loyal. Anders.</h2>
+    <p class="lead">Seit 2020 produziert stepmotion aus Plochingen Videos für Vereine, Verlage, Eventveranstalter und Unternehmen. <b>Wir bleiben vom ersten Gespräch bis zum fertigen Film an deiner Seite</b> – und behandeln jedes Projekt, als wäre es unser eigenes.</p>
+  </div>
+  <div class="wrap macro" aria-hidden="true">
+    <svg viewBox="0 0 900 520" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="lensglass" cx=".42" cy=".38" r=".7"><stop offset="0" stop-color="#3b5d66"/><stop offset=".35" stop-color="#14262b"/><stop offset=".7" stop-color="#05090a"/><stop offset="1" stop-color="#000"/></radialGradient>
+        <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2f4f6"/><stop offset=".3" stop-color="#5b6168"/><stop offset=".55" stop-color="#1b1c1f"/><stop offset=".8" stop-color="#8d949b"/><stop offset="1" stop-color="#2a2c30"/></linearGradient>
+        <radialGradient id="flare" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#bfe3ea" stop-opacity=".9"/><stop offset="1" stop-color="#bfe3ea" stop-opacity="0"/></radialGradient>
+        <filter id="b2"><feGaussianBlur stdDeviation="40"/></filter>
+      </defs>
+      <ellipse cx="450" cy="270" rx="300" ry="200" fill="#5aa6b5" opacity=".18" filter="url(#b2)"/>
+      <ellipse cx="520" cy="230" rx="160" ry="120" fill="#7a5bd1" opacity=".14" filter="url(#b2)"/>
+      <circle cx="450" cy="260" r="236" fill="url(#ring)"/>
+      <circle cx="450" cy="260" r="222" fill="#0b0b0c"/>
+      <g stroke="#2b2c30" stroke-width="3">
+        <circle cx="450" cy="260" r="214" fill="none" stroke-dasharray="2 6"/>
+      </g>
+      <circle cx="450" cy="260" r="196" fill="url(#ring)" opacity=".85"/>
+      <circle cx="450" cy="260" r="184" fill="#070708"/>
+      <circle cx="450" cy="260" r="168" fill="url(#lensglass)"/>
+      <circle cx="450" cy="260" r="120" fill="none" stroke="#81b0ba" stroke-opacity=".25" stroke-width="2"/>
+      <circle cx="450" cy="260" r="70" fill="#000"/>
+      <circle cx="450" cy="260" r="70" fill="none" stroke="#3b5d66" stroke-opacity=".6"/>
+      <ellipse cx="390" cy="200" rx="64" ry="34" transform="rotate(-30 390 200)" fill="#fff" opacity=".18"/>
+      <circle cx="510" cy="320" r="16" fill="url(#flare)"/>
+      <circle cx="372" cy="186" r="8" fill="#fff" opacity=".8"/>
+    </svg>
+  </div>
+</section>
+
+<section class="proof"><div class="wrap">
+  <div class="panel">
+    <div class="panel-h">
+      <h2>Was in jedem Projekt steckt.</h2>
+      <label class="sel">Format wählen
+        <select id="fmt"><option value="vlog">VLog-Produktion</option><option value="live">Livestream</option><option value="interview">Interview</option><option value="drohne">Drohne &amp; Film</option></select>
+      </label>
+    </div>
+    <div class="tiles" id="tiles"></div>
+  </div>
+</div></section>
+
+<section class="proj" id="projekte">
+  <div class="wrap hl-head"><h2 class="h2">Aktuelle Projekte.</h2><a class="tl" href="projekte.html">Alle Projekte</a></div>
+  <div class="prail" id="prail"></div>
+  <div class="wrap">
+    <div class="pads"><button class="pad" id="pprev" aria-label="Vorheriges Projekt">‹</button><button class="pad" id="pnext" aria-label="Nächstes Projekt">›</button></div>
+  </div>
+</section>
+
+<section class="light clients" id="kunden"><div class="wrap">
+  <p class="eyebrow">Unsere Kunden</p>
+  <h2 class="h2">Partner, die uns vertrauen.</h2>
+  <div class="marks"><span>WBC Germany</span><span>Team Maximus Events</span><span>WKA</span><span>Storchenverlag</span><span>MRT KFZ-Sachverständiger</span></div>
+</div></section>
+
+<section class="light contact" id="kontakt"><div class="wrap">
+  <div class="hl-head" style="margin-bottom:48px"><h2 class="h2">Dein nächstes Projekt? Sprechen wir.</h2></div>
+  <div class="cgrid">
+    <div class="card">
+      <p class="lab">Angebot anfragen</p>
+      <h3>Erzähl uns von deiner Idee.</h3>
+      <p>Wir melden uns mit einem individuellen Angebot – Preise richten sich nach Umfang und Format.</p>
+      <form id="form">
+        <div class="row"><label>Name<input id="f-name" required autocomplete="name"></label><label>E-Mail<input id="f-mail" type="email" required autocomplete="email"></label></div>
+        <label>Format<select id="f-fmt"><option>VLog-Produktion</option><option>Livestream</option><option>Interview-Produktion</option><option>Drohne &amp; Film</option><option>Noch offen</option></select></label>
+        <label>Nachricht<textarea id="f-msg" required></textarea></label>
+        <div><button class="btn" type="submit">Anfrage senden</button></div>
+        <p class="ok" id="ok" role="status"></p>
+      </form>
+    </div>
+    <div class="cards">
+      <div class="card"><p class="lab">Studio</p><h3>Plochingen</h3><p>Brühlstr. 16/1<br>73207 Plochingen</p></div>
+      <div class="card"><p class="lab">Direkt</p><h3>Ruf an oder schreib.</h3><p><a href="tel:+491727692639">+49 172 7692639</a><br><a href="mailto:step_motion@outlook.de">step_motion@outlook.de</a></p></div>
+    </div>
+  </div>
+</div></section>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+
+/* Leistungs-Karussell */
+const rail=$('#rail'),slides=[...rail.children],dots=$('#dots');
+dots.innerHTML=slides.map((_,i)=>`<button aria-label="Leistung ${i+1}"></button>`).join('');
+const db=[...dots.children];
+const go=i=>{i=Math.max(0,Math.min(slides.length-1,i));rail.scrollTo({left:slides[i].offsetLeft-slides[0].offsetLeft,behavior:'smooth'})};
+const cur=()=>{let b=0,d=1e9;slides.forEach((s,i)=>{const x=Math.abs(s.offsetLeft-slides[0].offsetLeft-rail.scrollLeft);if(x<d){d=x;b=i}});return b};
+const sync=()=>{const c=cur();db.forEach((b,i)=>b.setAttribute('aria-current',i===c));$('#prev').disabled=c===0;$('#next').disabled=c===slides.length-1};
+db.forEach((b,i)=>b.onclick=()=>go(i));$('#prev').onclick=()=>go(cur()-1);$('#next').onclick=()=>go(cur()+1);
+rail.addEventListener('scroll',()=>requestAnimationFrame(sync));
+rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(cur()+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur()-1)}});
+sync();
+
+/* Proof-Kacheln je Format */
+const lens=`<svg viewBox="0 0 300 300"><defs><radialGradient id="g1" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#3b5d66"/><stop offset=".6" stop-color="#05090a"/></radialGradient></defs><ellipse cx="150" cy="150" rx="110" ry="90" fill="#5aa6b5" opacity=".25" style="filter:blur(26px)"/><circle cx="150" cy="150" r="92" fill="#1b1c1f" stroke="#8d949b" stroke-width="6"/><circle cx="150" cy="150" r="70" fill="url(#g1)"/><circle cx="128" cy="126" r="10" fill="#fff" opacity=".7"/></svg>`;
+const wave=`<svg viewBox="0 0 300 300"><g fill="#81b0ba">${Array.from({length:22},(_,i)=>{const h=20+Math.abs(Math.sin(i*1.7))*120;return `<rect x="${30+i*11}" y="${150-h/2}" width="6" height="${h}" rx="3" opacity="${.45+.5*Math.abs(Math.cos(i))}"/>`}).join('')}</g></svg>`;
+const live=`<svg viewBox="0 0 300 300"><circle cx="150" cy="150" r="70" fill="#ff3b30" opacity=".12" style="filter:blur(16px)"/><rect x="95" y="128" width="110" height="44" rx="22" fill="#ff3b30"/><text x="150" y="157" fill="#fff" font-family="Inter" font-weight="700" font-size="20" text-anchor="middle">● LIVE</text></svg>`;
+const drone=`<svg viewBox="0 0 300 300" fill="none" stroke="#bfe3ea" stroke-width="3" stroke-linecap="round"><rect x="126" y="136" width="48" height="28" rx="10" fill="#1d1d1f"/><path d="M126 142L86 112M174 142l40-30M126 158l-40 30M174 158l40 30"/><ellipse cx="86" cy="112" rx="30" ry="6"/><ellipse cx="214" cy="112" rx="30" ry="6"/><ellipse cx="86" cy="188" rx="30" ry="6"/><ellipse cx="214" cy="188" rx="30" ry="6"/><circle cx="150" cy="172" r="7" fill="#81b0ba" stroke="none"/></svg>`;
+const T={
+ vlog:[['n','Idee','Gemeinsam vom Konzept zur ersten Szene.'],['art',lens],['n','Schnitt','Rhythmus, Farbe und Ton aus einer Hand.'],['n','YouTube','Upload-fertig, im Format deines Kanals.'],['art',wave],['n','Du','Im Mittelpunkt – nicht die Technik.']],
+ live:[['art',live],['n','YouTube','Streaming direkt auf deinen Kanal.'],['n','Mehrere','Kameraperspektiven, live geschnitten.'],['art',wave],['n','Echtzeit','Grafiken und Bauchbinden im Stream.'],['n','Vor Ort','Aufbau, Technik und Betreuung durch uns.']],
+ interview:[['n','Licht','Ein Set, in dem sich jeder wohlfühlt.'],['art',lens],['n','Ton','Klare Stimmen, auch bei mehreren Sprechern.'],['n','Team','Du und deine Leute, authentisch erzählt.'],['art',wave],['n','Clips','Kurze Ausschnitte für Social Media.']],
+ drohne:[['art',drone],['n','Luft','Aufnahmen aus neuen Perspektiven.'],['n','Film','Von der Planung bis zum fertigen Schnitt.'],['art',lens],['n','Event','Großveranstaltungen eindrucksvoll eingefangen.'],['n','Story','Bilder, die eine Geschichte tragen.']]
+};
+const tiles=$('#tiles');
+const render=k=>{tiles.innerHTML=T[k].map(t=>t[0]==='art'?`<div class="tile" aria-hidden="true">${t[1]}</div>`:`<div class="tile"><div><p class="n">${t[1]}</p><p class="q">${t[2]}</p></div></div>`).join('')};
+$('#fmt').onchange=e=>render(e.target.value);render('vlog');
+
+/* Projekt-Galerie – Thumbnails aus dem stepmotion-Archiv (laden auf eigener Domain) */
+const P=[['img/storch-tile.jpg','storchenverlag','Storchenverlag','Selbstdarstellung eines Buchverlags.'],['img/atha-tile.jpg','maximus','Maximus Fight Night IV','Social-Media-Content rund um Atha Kasapis.'],['img/weiss-tile.jpg','weiss','Peter Weiss','Porträt für WBC Muay Thai Deutschland.'],['img/alomos-tile.jpg','alamos','Damien Alamos','Interview mit dem Lumpini Champion.'],['img/lucas-tile.jpg','lucas','Matt Lucas','Vlog von der WM in Verona.']];
+
+
+const prail=$('#prail');
+prail.innerHTML=P.map((p,i)=>`<figure class="pi ${i%2===0?'w':'n'}"><a href="projekte.html#${p[1]}" style="text-decoration:none;color:inherit"><div class="m" style="background-image:url(${p[0]})"></div><figcaption><b>${p[2]}.</b> ${p[3]}</figcaption></a></figure>`).join('');
+const pi=[...prail.children];
+const pcur=()=>{let b=0,d=1e9;pi.forEach((s,i)=>{const x=Math.abs(s.offsetLeft-pi[0].offsetLeft-prail.scrollLeft);if(x<d){d=x;b=i}});return b};
+const pgo=i=>{i=Math.max(0,Math.min(pi.length-1,i));prail.scrollTo({left:pi[i].offsetLeft-pi[0].offsetLeft,behavior:'smooth'})};
+const psync=()=>{const c=pcur();$('#pprev').disabled=c===0;$('#pnext').disabled=prail.scrollLeft+prail.clientWidth>=prail.scrollWidth-4};
+$('#pprev').onclick=()=>pgo(pcur()-1);$('#pnext').onclick=()=>pgo(pcur()+1);
+prail.addEventListener('scroll',()=>requestAnimationFrame(psync));psync();
+
+}
+</script>
+<section class="dir" aria-label="Weiter entdecken"><div class="wrap">
+  <h2 class="h2">Weiter entdecken.</h2>
+  <div class="cols">
+    <div><p class="lab">Leistungen</p><ul class="big"><li><a href="leistungen.html#vlog">VLog-Produktion</a></li><li><a href="leistungen.html#live">Livestream</a></li><li><a href="leistungen.html#interview">Interviews</a></li><li><a href="leistungen.html#drohne">Drohne &amp; Film</a></li></ul></div>
+    <div><p class="lab">stepmotion</p><ul><li><a href="index.html">Startseite</a></li><li><a href="ueber-uns.html">Über uns</a></li><li><a href="projekte.html">Projekte</a></li><li><a href="kontakt.html">Kontakt</a></li></ul></div>
+    <div><p class="lab">Folgen</p><ul><li><a href="https://www.youtube.com/@step_motion238">YouTube</a></li><li><a href="https://www.instagram.com/step_motion2020">Instagram</a></li><li><a href="https://linktr.ee/step_motion">Linktree</a></li></ul></div>
+  </div>
+</div></section>
+<footer><div class="wrap">
+  <p>Preise auf Anfrage. Alle Angebote individuell nach Umfang, Drehtagen und Format.</p>
+  <p class="ainote">Einzelne Bilder und Clips auf dieser Seite sind KI-generierte Stimmungsbilder (Higgsfield) und zeigen keine Kundenprojekte.</p>
+  <div class="r"><span>© 2020–2026 stepmotion production · Brühlstr. 16/1 · 73207 Plochingen</span><span><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></span></div>
+</div></footer>
+<script src="site.js"></script>
+</body>
+</html>
