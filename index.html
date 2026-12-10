@@ -10,7 +10,8 @@
 
 <header class="gnav"><div class="wrap">
   <a class="logo" href="#top" aria-label="stepmotion Startseite">stepmotion</a>
-  <nav class="links" aria-label="Hauptnavigation"><a href="leistungen.html">Leistungen</a><a href="projekte.html">Projekte</a><a href="ueber-uns.html">Über uns</a><a href="kontakt.html">Kontakt</a></nav>
+  <nav class="links" id="mainnav" aria-label="Hauptnavigation"><a href="leistungen.html">Leistungen</a><a href="projekte.html">Projekte</a><a href="ueber-uns.html">Über uns</a><a href="kontakt.html">Kontakt</a></nav>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav" aria-label="Menü öffnen"><span></span><span></span></button>
 </div></header>
 <nav class="lnav" id="lnav" aria-label="Schnellnavigation">
   <b>stepmotion</b><a class="s" href="#leistungen">Leistungen</a><a class="s" href="#projekte">Projekte</a><a class="btn" href="#kontakt">Anfragen</a>
@@ -86,6 +87,19 @@
   </div>
   <div class="ctrl"><button class="pad" id="prev" aria-label="Vorherige Leistung">‹</button><div class="dots" id="dots"></div><button class="pad" id="next" aria-label="Nächste Leistung">›</button></div>
 </section>
+
+<section class="tl-pin" id="ablauf"><div class="tl-sticky"><div class="wrap">
+  <div class="tl-head"><div><p class="eyebrow">So entsteht dein Film</p><h2 class="h2 two">Von der Idee bis zum Upload.<br><span>Ein Team, eine Timeline.</span></h2></div>
+  <p class="tl-tc" aria-hidden="true"><span id="tc">00:00:00:00</span></p></div>
+  <div class="editor">
+    <div class="ed-top" aria-hidden="true"><i></i><i></i><i></i><span>stepmotion – Projekt.timeline</span></div>
+    <div class="ed-body">
+      <div class="ruler" aria-hidden="true"><div class="ticks"><span style="left:0.0%">00:00:00</span><span style="left:12.5%">00:01:00</span><span style="left:25.0%">00:02:00</span><span style="left:37.5%">00:03:00</span><span style="left:50.0%">00:04:00</span><span style="left:62.5%">00:05:00</span><span style="left:75.0%">00:06:00</span><span style="left:87.5%">00:07:00</span></div></div>
+      <div class="tracks"><div class="tr" data-s="0.0" data-l="0.16"><div class="tlab"><b>Anfrage</b><span>Du erzählst uns von deinem Vorhaben – per Formular, Mail oder Telefon.</span></div><div class="tlane"><i class="bar c1" style="left:0.0%;width:16.0%"><i class="fillb"></i></i></div></div><div class="tr" data-s="0.14" data-l="0.22"><div class="tlab"><b>Konzept</b><span>Wir klären Ziel, Format und Ablauf und schicken dir ein Angebot.</span></div><div class="tlane"><i class="bar c2" style="left:14.0%;width:22.0%"><i class="fillb"></i></i></div></div><div class="tr" data-s="0.34" data-l="0.26"><div class="tlab"><b>Dreh</b><span>Kamera, Licht und Ton – bei dir vor Ort, im Studio oder beim Event.</span></div><div class="tlane"><i class="bar c3" style="left:34.0%;width:26.0%"><i class="fillb"></i></i></div></div><div class="tr" data-s="0.58" data-l="0.26"><div class="tlab"><b>Schnitt</b><span>Schnitt, Ton, Grading und Musik. Du bekommst eine Vorschau für dein Feedback.</span></div><div class="tlane"><i class="bar c1" style="left:58.0%;width:26.0%"><i class="fillb"></i></i></div></div><div class="tr" data-s="0.82" data-l="0.18"><div class="tlab"><b>Upload</b><span>Die fertigen Dateien in allen Formaten, die du brauchst.</span></div><div class="tlane"><i class="bar c2" style="left:82.0%;width:18.0%"><i class="fillb"></i></i></div></div><div class="phead" aria-hidden="true"><i></i></div></div>
+    </div>
+  </div>
+  <div class="tcaps" aria-live="polite"><div class="tcap" data-i="0"><b>Anfrage.</b> Du erzählst uns von deinem Vorhaben – per Formular, Mail oder Telefon.</div><div class="tcap" data-i="1"><b>Konzept.</b> Wir klären Ziel, Format und Ablauf und schicken dir ein Angebot.</div><div class="tcap" data-i="2"><b>Dreh.</b> Kamera, Licht und Ton – bei dir vor Ort, im Studio oder beim Event.</div><div class="tcap" data-i="3"><b>Schnitt.</b> Schnitt, Ton, Grading und Musik. Du bekommst eine Vorschau für dein Feedback.</div><div class="tcap" data-i="4"><b>Upload.</b> Die fertigen Dateien in allen Formaten, die du brauchst.</div></div>
+</div></div></section>
 
 <section class="chap" id="ueber">
   <div class="wrap copy">
@@ -227,7 +241,7 @@ prail.addEventListener('scroll',()=>requestAnimationFrame(psync));psync();
 <footer><div class="wrap">
   <p>Preise auf Anfrage. Alle Angebote individuell nach Umfang, Drehtagen und Format.</p>
   <p class="ainote">Einzelne Bilder und Clips auf dieser Seite sind KI-generierte Stimmungsbilder (Higgsfield) und zeigen keine Kundenprojekte.</p>
-  <div class="r"><span>© 2020–2026 stepmotion production · Brühlstr. 16/1 · 73207 Plochingen</span><span><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></span></div>
+  <div class="r"><span>© 2020–2026 stepmotion production</span><span><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></span></div>
 </div></footer>
 <script src="site.js"></script>
 </body>

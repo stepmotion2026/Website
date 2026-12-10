@@ -8,9 +8,8 @@ Hochladen
 - Die Ordner fonts, img und vid mit hochladen – ohne sie fehlen Schrift, Bilder und Videos.
 - SSL/HTTPS beim Hoster für stepmotion.de aktivieren (meist ein Schalter, Let's Encrypt).
 
-Vor dem Livegang ausfüllen (gelb markiert auf den Seiten)
-- impressum.html: Inhaber, ggf. USt-IdNr.
-- datenschutz.html: Name, Hosting-Anbieter, Datum.
+Rechtstexte
+- impressum.html und datenschutz.html sind ausgefüllt (Inhaber: Stephan Schneider).
 
 Hinweise
 - Keine Datenbank, kein PHP nötig: reine statische Website.

@@ -10,7 +10,8 @@
 <body>
 <header class="gnav"><div class="wrap">
   <a class="logo" href="index.html" aria-label="stepmotion Startseite">stepmotion</a>
-  <nav class="links" aria-label="Hauptnavigation"><a href="leistungen.html" aria-current="page">Leistungen</a><a href="projekte.html">Projekte</a><a href="ueber-uns.html">Über uns</a><a href="kontakt.html">Kontakt</a></nav>
+  <nav class="links" id="mainnav" aria-label="Hauptnavigation"><a href="leistungen.html" aria-current="page">Leistungen</a><a href="projekte.html">Projekte</a><a href="ueber-uns.html">Über uns</a><a href="kontakt.html">Kontakt</a></nav>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav" aria-label="Menü öffnen"><span></span><span></span></button>
 </div></header>
 <nav class="lnav" id="lnav" aria-label="Seitennavigation">
   <b>Leistungen</b><a class="s" href="index.html">Übersicht</a><a class="s" href="projekte.html">Projekte</a><a class="btn" href="kontakt.html">Anfragen</a>
@@ -34,17 +35,18 @@
   <div><p class="eyebrow">Drohne &amp; Film</p><h2>Neue Perspektiven. Von oben bis zum letzten Schnitt.</h2><p class="lead">Luftaufnahmen geben Orten, Events und Unternehmen eine Größe, die vom Boden aus nicht möglich ist. <b>Kombiniert mit Bodenaufnahmen entsteht ein ganzer Film.</b></p><ul class="ticks"><li><b>Luftaufnahmen</b> von Gelände, Gebäuden und Events</li><li><b>Imagefilme</b> von der Idee bis zur fertigen Fassung</li><li><b>Planung und Abstimmung</b> der Flüge vorab</li><li><b>Kino-Look</b> durch Color Grading</li></ul><a class="tl" href="kontakt.html#drohne">Drohnenflug anfragen</a></div>
   <div class="media"><video id="v-drohne" data-loop autoplay muted loop playsinline poster="img/drohne.jpg" src="vid/drohne.mp4" aria-label="Luftaufnahme einer Kleinstadt im Flusstal bei Abendsonne"></video></div>
 </div></section>
-<section class="steps"><div class="wrap">
-  <p class="eyebrow">So arbeiten wir</p>
-  <h2 class="display" style="font-size:clamp(40px,6vw,80px)">Von der Idee bis zum Upload.</h2>
-  <ol>
-    <li><i>1</i><h3>Anfrage</h3><p>Du erzählst uns von deinem Vorhaben – per Formular, Mail oder Telefon.</p></li>
-    <li><i>2</i><h3>Konzept</h3><p>Wir besprechen Ziel, Format und Ablauf und schicken dir ein Angebot.</p></li>
-    <li><i>3</i><h3>Dreh</h3><p>Wir kommen mit Kamera, Licht und Ton zu dir oder zu deinem Event.</p></li>
-    <li><i>4</i><h3>Schnitt</h3><p>Schnitt, Farbe, Musik. Du bekommst eine Vorschau für dein Feedback.</p></li>
-    <li><i>5</i><h3>Upload</h3><p>Die fertigen Dateien in allen Formaten, die du brauchst.</p></li>
-  </ol>
-</div></section>
+<section class="tl-pin" id="ablauf"><div class="tl-sticky"><div class="wrap">
+  <div class="tl-head"><div><p class="eyebrow">So arbeiten wir</p><h2 class="h2 two">Von der Idee bis zum Upload.<br><span>Ein Team, eine Timeline.</span></h2></div>
+  <p class="tl-tc" aria-hidden="true"><span id="tc">00:00:00:00</span></p></div>
+  <div class="editor">
+    <div class="ed-top" aria-hidden="true"><i></i><i></i><i></i><span>stepmotion – Projekt.timeline</span></div>
+    <div class="ed-body">
+      <div class="ruler" aria-hidden="true"><div class="ticks"><span style="left:0.0%">00:00:00</span><span style="left:12.5%">00:01:00</span><span style="left:25.0%">00:02:00</span><span style="left:37.5%">00:03:00</span><span style="left:50.0%">00:04:00</span><span style="left:62.5%">00:05:00</span><span style="left:75.0%">00:06:00</span><span style="left:87.5%">00:07:00</span></div></div>
+      <div class="tracks"><div class="tr" data-s="0.0" data-l="0.16"><div class="tlab"><b>Anfrage</b><span>Du erzählst uns von deinem Vorhaben – per Formular, Mail oder Telefon.</span></div><div class="tlane"><i class="bar c1" style="left:0.0%;width:16.0%"><i class="fillb"></i></i></div></div><div class="tr" data-s="0.14" data-l="0.22"><div class="tlab"><b>Konzept</b><span>Wir klären Ziel, Format und Ablauf und schicken dir ein Angebot.</span></div><div class="tlane"><i class="bar c2" style="left:14.0%;width:22.0%"><i class="fillb"></i></i></div></div><div class="tr" data-s="0.34" data-l="0.26"><div class="tlab"><b>Dreh</b><span>Kamera, Licht und Ton – bei dir vor Ort, im Studio oder beim Event.</span></div><div class="tlane"><i class="bar c3" style="left:34.0%;width:26.0%"><i class="fillb"></i></i></div></div><div class="tr" data-s="0.58" data-l="0.26"><div class="tlab"><b>Schnitt</b><span>Schnitt, Ton, Grading und Musik. Du bekommst eine Vorschau für dein Feedback.</span></div><div class="tlane"><i class="bar c1" style="left:58.0%;width:26.0%"><i class="fillb"></i></i></div></div><div class="tr" data-s="0.82" data-l="0.18"><div class="tlab"><b>Upload</b><span>Die fertigen Dateien in allen Formaten, die du brauchst.</span></div><div class="tlane"><i class="bar c2" style="left:82.0%;width:18.0%"><i class="fillb"></i></i></div></div><div class="phead" aria-hidden="true"><i></i></div></div>
+    </div>
+  </div>
+  <div class="tcaps" aria-live="polite"><div class="tcap" data-i="0"><b>Anfrage.</b> Du erzählst uns von deinem Vorhaben – per Formular, Mail oder Telefon.</div><div class="tcap" data-i="1"><b>Konzept.</b> Wir klären Ziel, Format und Ablauf und schicken dir ein Angebot.</div><div class="tcap" data-i="2"><b>Dreh.</b> Kamera, Licht und Ton – bei dir vor Ort, im Studio oder beim Event.</div><div class="tcap" data-i="3"><b>Schnitt.</b> Schnitt, Ton, Grading und Musik. Du bekommst eine Vorschau für dein Feedback.</div><div class="tcap" data-i="4"><b>Upload.</b> Die fertigen Dateien in allen Formaten, die du brauchst.</div></div>
+</div></div></section>
 <section class="cta"><div class="wrap">
   <h2 class="display" style="font-size:clamp(40px,6vw,80px)">Welches Format passt zu dir?</h2>
   <p class="lead">Erzähl uns kurz von deinem Projekt. Wir melden uns mit einem Vorschlag und einem individuellen Angebot.</p>
@@ -61,7 +63,7 @@
 <footer><div class="wrap">
   <p>Preise auf Anfrage. Alle Angebote individuell nach Umfang, Drehtagen und Format.</p>
   <p class="ainote">Einzelne Bilder und Clips auf dieser Seite sind KI-generierte Stimmungsbilder (Higgsfield) und zeigen keine Kundenprojekte.</p>
-  <div class="r"><span>© 2020–2026 stepmotion production · Brühlstr. 16/1 · 73207 Plochingen</span><span><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></span></div>
+  <div class="r"><span>© 2020–2026 stepmotion production</span><span><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></span></div>
 </div></footer>
 <script src="site.js"></script>
 </body>
