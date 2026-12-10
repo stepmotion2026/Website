@@ -236,6 +236,9 @@ const update=()=>{
     if(o.tc){const fr=Math.round(p*8*60*25);o.tc.textContent='00:'+fmt(Math.floor(fr/1500))+':'+fmt(Math.floor(fr/25)%60)+':'+fmt(fr%25)}
   });
 };
+const plx=$$('[data-parallax]');
+const upd2=()=>{if(RM)return;const vh=innerHeight;plx.forEach(im=>{const r=im.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;const k=(r.top+r.height/2-vh/2)/(vh/2+r.height/2);im.style.setProperty('--py',(-6+k*6).toFixed(2)+'%')})};
+addEventListener('scroll',upd2,{passive:true});upd2();
 addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(update)}},{passive:true});
 addEventListener('resize',update);update();
 }
